@@ -7,7 +7,7 @@ type OTPCredential = {
 };
 
 export default function useOtpAutofill(
-  callback: Dispatch<string | null>,
+  callback: Dispatch<string>,
   options?: { skip?: boolean }
 ) {
   const callbackRef = useRef(callback);
